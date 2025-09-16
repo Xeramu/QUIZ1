@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Web Umarex</title>
+
+    <style>
+        Body{
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman';
+            line-height: 1,6cm;
+            margin: 20px;
+            padding: 0px;
+            background-color: #FAFDD6;
+        }
+    
+    header,main,footer{margin-bottom: 20px;}
+    
+    header{
+        background: #647FBC; 
+        color: rgb(255, 255, 255);
+        padding: 150px 150px;
+        text-align: center;
+        border-radius: 20px;        
+    }
+    
+    header h1{
+        margin:0px
+    }
+    
+    nav{
+        margin-top: 20px;}
+        
+    nav a{
+        color: #ffffff ;
+        text-decoration-color: #ffffff;
+        padding: 10px 10px ;
+        border-radius: 5px;
+        background: #6F00FF;
+    }
+    .container{
+        display:flex;
+        gap:20px;
+    }
+
+    .main-content, aside{
+        color: #FAFDD6;
+        background: #91ADC8;
+        padding:20px;
+        border-radius: 20px;        
+    }
+
+    .main-content{
+        flex:3;
+    }
+
+    aside{
+        flex:1;
+    }
+
+    hr{
+        border:1px solid rgb(255, 255, 255);
+    }
+
+        article{
+            width: 300px;
+            border: 1px solid #FAFDD6;
+            padding: 10px;
+            border-radius: 20px;
+            margin: 5px;
+            display: inline-block;
+        }
+
+        footer{
+            text-align: center;
+        }
+    </style>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+</head>
+<body>
+    <header>
+        <h1>Umarex Shauma Andromeda</h1>
+        <hr>
+        <p>University student</p>
+    </header>
+
+    <div class="container">
+        <main class="main-content">
+            <section class="contact-info">
+                <h2><p>About me</p></h2>
+                <p>Hello! my name is <b>Umarex Shauma Andromeda</b>. And I'm a sophomore student, majoring in Computer Science @ The University of Education Indonesia</p>
+            </section>
+            <hr>
+            <section class="skills">
+                <h2>Skills</h2>
+                <ul>
+                    <li>Able to work with a team</li>
+                    <li>Advanced in the English language</li>
+                    <li>Able to code using C++</li>
+                </ul>
+            </section>
+
+            <hr>
+
+            <section class="certifications">
+                <h2>Certificates</h2>
+                <details>
+                    <summary>Certificate #1</summary>
+                    <p>I have completed a training program and achieved certificate #1</p>
+                </details>
+                <details>
+                    <summary>Certificate #2</summary>
+                    <p>I have won a competition and achieved certificate #2</p>
+                </details>
+            </section>
+
+            <hr>
+
+            <section class="projects">
+              <h2>Projects</h2>
+              <article>
+                <img src="asset/img/My profile picture.png" style=float:left width="100" alt="Project #1">
+                <h3>Project #1</h3>
+                <p>This project is about the first project.</p>
+                <p><a href="#">Link to project #1</a>
+              </article>  
+              <article>
+                <img src="asset/img/My profile picture.png" style=float:left width="100" alt="Project #2">
+                <h3>Project #2</h3>
+                <p>This project is about the second project.</p>
+                <p><a href="#">Link to project #2</a>
+              </article>  
+            </section>
+        </main>
+
+        <aside>
+            <h2>"It's Better to Burn Out Rather Than Fade Away"</h2>
+            <img src="asset/img/My profile picture.png" style=float:left width="100" alt="My profile pic">
+            <h2>Personal Infomation</p></h2>
+            <hr>
+            <p>Birthdate: XX/XX/XXXX</p>
+            <p>Citizenship: Indonesian</p>
+            <h2>Contact Infomation</p></h2>
+            <hr>
+            <p>Email: xxxxxx@gmail.com</p>
+            <p>Phone number: xxxxxxxxxxxx</p>
+            <p>Address: Jl. xxxxxxxx, No. xx, Jawa Barat</p>
+            <h2>Hobby</h2>
+            <hr>
+            <ul>
+                <li>Listening to music</li>
+                <li>Travelling with family</li>
+                <li>Writing short stories</li>
+            </ul>
+            <h2>You can find me on</h2>
+            <hr>
+            <p><i class="fa-brands fa-square-instagram"></i><a href="https://instagram.com/andromedaumarex" target="_blank">instagram</a></p>
+        </aside>
+    </div>
+
+    <form>
+        <div class="mb-3">
+          <label for="exampleInputEmail1" class="form-label">Email address</label>
+          <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+          <div id="emailHelp" class="form-text">istg, I'll never share your email with anyone else.</div>
+        </div>
+        <div class="mb-3">
+          <label for="exampleInputMessage1" class="form-label">Any message for me?</label>
+          <input type="message" class="form-control" id="exampleInputMessage1">
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+
+    <footer>
+    </footer>
+</body>
+</html>
