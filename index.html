@@ -14,7 +14,7 @@
             background-color: #FAFDD6;
         }
     
-    header,main,footer{margin-bottom: 20px;}
+    header,main,aside,footer{margin-bottom: 20px;}
     
     header{
         background: #647FBC; 
@@ -69,6 +69,7 @@
             border-radius: 20px;
             margin: 5px;
             display: inline-block;
+            justify-content: space-between; 
         }
 
         footer{
@@ -90,37 +91,31 @@
     <div class="container">
         <main class="main-content">
             <section class="contact-info">
-                <h2><p>About me</p></h2>
-                <p>Hello! my name is <b>Umarex Shauma Andromeda</b>. And I'm a sophomore student, majoring in Computer Science @ The University of Education Indonesia</p>
+                <h2><p style="text-align: center;"> == About me == </p></h2>
+                <hr>
+                <p style="text-align: center;">Hello! my name is <b>Umarex Shauma Andromeda</b>. I'm a sophomore student, majoring in Computer Science @ The University of Education Indonesia.</p>
+                <p style="text-align: center;">I have a passion in web designing, story building, and listening to music. I've always been curious and interested about all things computer and sci-fy stuff!</p>
+                <p style="text-align: center;">Makes me wonder what kind of future that humanity is going to evetually arrive in. Hopefully it's a good one. It's pretty depressing to find out that the world is going to end before we ever reached peace. No more wars, no more suffering, no more hunger, no more sadness. I guess in one way or another, we'll reach global peace. And it'll be after the world ends. Because there are no more humans to cause suffering or even experience suffering. Hey... maybe I should write about it!</p>
             </section>
-            <hr>
+        </main>
+    </div>
+
+    <div class="container">
+        <main class="main-content">
             <section class="skills">
                 <h2>Skills</h2>
+                <hr>
                 <ul>
                     <li>Able to work with a team</li>
                     <li>Advanced in the English language</li>
                     <li>Able to code using C++</li>
+                    <li>Day Dream</li>
+                    <li>Have so many story ideas yet completing NONE</li>
                 </ul>
             </section>
-
-            <hr>
-
-            <section class="certifications">
-                <h2>Certificates</h2>
-                <details>
-                    <summary>Certificate #1</summary>
-                    <p>I have completed a training program and achieved certificate #1</p>
-                </details>
-                <details>
-                    <summary>Certificate #2</summary>
-                    <p>I have won a competition and achieved certificate #2</p>
-                </details>
-            </section>
-
-            <hr>
-
             <section class="projects">
               <h2>Projects</h2>
+              <hr>
               <article>
                 <img src="asset/img/My profile picture.png" style=float:left width="100" alt="Project #1">
                 <h3>Project #1</h3>
@@ -133,10 +128,21 @@
                 <p>This project is about the second project.</p>
                 <p><a href="#">Link to project #2</a>
               </article>  
+              <article>
+                <img src="asset/img/My profile picture.png" style=float:left width="100" alt="Project #1">
+                <h3>Project #3</h3>
+                <p>This project is about the third project.</p>
+                <p><a href="#">Link to project #3</a>
+              </article>  
+              <article>
+                <img src="asset/img/My profile picture.png" style=float:left width="100" alt="Project #2">
+                <h3>Project #4</h3>
+                <p>This project is about the fourth project.</p>
+                <p><a href="#">Link to project #2</a>
+              </article>  
             </section>
         </main>
-
-        <aside>
+         <aside>
             <h2>"It's Better to Burn Out Rather Than Fade Away"</h2>
             <img src="asset/img/My profile picture.png" style=float:left width="100" alt="My profile pic">
             <h2>Personal Infomation</p></h2>
@@ -152,29 +158,17 @@
             <hr>
             <ul>
                 <li>Listening to music</li>
-                <li>Travelling with family</li>
+                <li>Jogging</li>
                 <li>Writing short stories</li>
+                <li>Day Dreaming</li>
             </ul>
             <h2>You can find me on</h2>
             <hr>
             <p><i class="fa-brands fa-square-instagram"></i><a href="https://instagram.com/andromedaumarex" target="_blank">instagram</a></p>
         </aside>
     </div>
-
-    <form>
-        <div class="mb-3">
-          <label for="exampleInputEmail1" class="form-label">Email address</label>
-          <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-          <div id="emailHelp" class="form-text">istg, I'll never share your email with anyone else.</div>
-        </div>
-        <div class="mb-3">
-          <label for="exampleInputMessage1" class="form-label">Any message for me?</label>
-          <input type="message" class="form-control" id="exampleInputMessage1">
-        </div>
-        <button type="submit" class="btn btn-primary">Submit</button>
-    </form>
-
     <footer>
+        <p>© 2025 Punya Umarex</p>
     </footer>
 </body>
 </html>
